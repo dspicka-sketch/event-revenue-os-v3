@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import type { CurrencyRevenue, ReconciliationRow, RevenueException } from "../domain/revenue.js";
 import { currencyScale, parseMoneyInput, type Measure } from "../domain/money.js";
 import type { UnderplayEstimate, UnderplayFit } from "../domain/underplay.js";
@@ -90,11 +91,17 @@ export function App() {
   const orgId = route.page === "home" ? null : route.orgId;
   const org = orgs?.find((o) => o.id === orgId) ?? null;
 
-  if (signedOut) return <div className="shell"><header className="topbar"><span className="brand">RevOS</span></header><main><LoginForm onDone={() => setSignedOut(false)} /></main></div>;
+  if (signedOut) return (
+    <>
+      <div className="shell"><header className="topbar"><span className="brand">RevOS</span></header><main><LoginForm onDone={() => setSignedOut(false)} /></main></div>
+      <Analytics />
+    </>
+  );
 
   return (
-    <div className={org?.is_fixture ? "shell fixture" : "shell"}>
-      <header className="topbar">
+    <>
+      <div className={org?.is_fixture ? "shell fixture" : "shell"}>
+        <header className="topbar">
         <Link to="/" go={go} className="brand">RevOS</Link>
         {orgs && orgs.length > 0 && (
           <label className="org-picker">
@@ -129,7 +136,9 @@ export function App() {
           : route.page === "discovery" ? <DiscoveryPage org={org!} onAuth={onAuthLost} />
           : null}
       </main>
-    </div>
+      </div>
+      <Analytics />
+    </>
   );
 }
 
