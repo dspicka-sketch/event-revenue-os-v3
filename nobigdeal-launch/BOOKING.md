@@ -75,20 +75,20 @@ Rules for all three: under 120 words; one specific reason; one link or a visible
 ### A. Radio pitch → Lower Grand Radio — `DRAFT · UNRESOLVED`
 *Unresolved until: (1) the listening link exists, (2) you've heard part of the 07.24.2026 Violet Discotheque episode, and (3) the address is confirmed on the live About page.*
 
-> **Subject:** Show idea: One More Record (soul → dance, guest hour)
+> **Subject:** Show idea: One More Record (guest hour)
 >
 > Hi Lower Grand,
 >
 > I've been going through your Mixcloud archive. Hearing Violet Discotheque next to your soul shows made me think a guest hour that bridges the two could fit.
 >
-> I DJ as NoBigDeal. It's a house party with friends: classic soul, funk and disco handing off to newer dance records that sound like they grew up on them, with never more than two from the same era in a row. Here's a [LENGTH]-minute take: **[LISTENING LINK]**
+> I DJ as NoBigDeal. I play like the host of a house party in a living room full of friends: no technical display, just vibe, selection and connection. My mix series is One More Record. Here's a [LENGTH]-minute take: **[LISTENING LINK]**
 >
 > Would you be open to a one-off guest mix? Happy to send a pre-recorded hour or come in, whichever is easier for you.
 >
 > Thanks,
 > NoBigDeal
 
-*(~110 words incl. subject. Swap "Hearing Violet Discotheque…" for one honest line about what you actually heard.)*
+*(~105 words incl. subject. Uses your 2026-12-03 bio. Swap "Hearing Violet Discotheque…" for one honest line about what you actually heard.)*
 
 ### B. Promoter pitch → International Waters (via the Vintage Space form or a promoter route) — `DRAFT · UNRESOLVED`
 *Unresolved until: you've cleared any day-job overlap, found a promoter route or decided the venue form is acceptable, and the link exists. Better still, say hi at a night first.*
@@ -99,14 +99,14 @@ Rules for all three: under 120 words; one specific reason; one link or a visible
 >
 > Saw the September International Waters lineup (house, disco, boogie, rare grooves) and it's exactly the room I'd want to play in.
 >
-> I DJ as NoBigDeal: the house party after the headliner. Old soul and funk next to newer dance records, no technical showing off, just getting people loose and dancing. Here's a [LENGTH]-minute live take: **[LISTENING LINK]**
+> I DJ as NoBigDeal. It's not that serious: a house party with friends, where vibe, selection and connection lead and the music is everything. Here's a [LENGTH]-minute live take: **[LISTENING LINK]**
 >
 > If you ever need someone for the early slot, I'd love to be considered. And if it's easier, I'll introduce myself at the next one.
 >
 > Thanks,
 > NoBigDeal
 
-*(~95 words incl. subject. Don't mention "Sonoma County" or "local" until you've approved the location line.)*
+*(~95 words incl. subject. Uses your 2026-12-03 bio and hook. Don't mention "Sonoma County" or "local" until you've approved the location line.)*
 
 ### C. Follow-up (either lead, 10–14 days after no reply) — `DRAFT`
 
