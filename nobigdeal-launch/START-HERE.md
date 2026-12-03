@@ -47,7 +47,7 @@ If you have one, run the 15-minute check in [FIRST-MIX](FIRST-MIX.md#already-hav
 - The pairing you identified: Jungle → TOKiMONSTA. Three records you'd put in one set: James Brown, The O'Jays, Rufus featuring Chaka Khan. The room's reaction hasn't been described.
 - Visual: the rain scene from the film reference (yes). Reality-TV gloss (veto). Real photography only.
 - Logo: you picked the hand-drawn winking shrug with "wall tag" lettering (2026-12-03). Files are in [brand/](brand/README.md).
-- Live photo: your shot at the decks, through the window (2026-12-03). You confirmed everyone recognisable in it approves its use. It's on the Wax Poetic selector page. Photographer credit: not yet confirmed.
+- Live photo: your shot at the decks, through the window (2026-12-03). You confirmed everyone recognisable in it approves its use. It's on the Wax Poetic selector page. Photo by Tashina Lemons (credited under the photo).
 
 **Exact approved wording:**
 - Hook: ______
