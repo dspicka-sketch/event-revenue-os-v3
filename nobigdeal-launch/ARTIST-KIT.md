@@ -13,7 +13,9 @@ How this file is laid out: **Part A** is finished copy you could lift. **Part B*
 
 ## 1. Flyer hook
 
-**NoBigDeal. The house party after the headliner.**
+**NoBigDeal. It’s not that serious…**
+
+*(Your pick, 2026-12-03. "The house party after the headliner" still works as a description in pitches.)*
 
 ## 2. Spoken intro (two sentences, for saying out loud)
 
@@ -32,11 +34,15 @@ Shorter, if someone asks "what kind of DJ?" at a bar:
 | **Guest mix on community or internet radio** (realistic now) | No draw required. The mix is the proof. | A 20–30 minute "One More Record" episode (see [FIRST-MIX](FIRST-MIX.md)). |
 | **Warm-up** (fine, with care) | Works if the warm-up brief is "get people moving and happy," not "save energy for the headliner." | Start with the friendliest records in the crate. |
 
-## 4. Promoter bio — short (~75 words, third person)
+## 4. Bio (your wording, 2026-12-03)
 
-> NoBigDeal plays like the host of a house party with friends: carefree, unpretentious, and all about the music. Started in 2026, NoBigDeal builds sets on selection, vibe and connection rather than technical display. Soul and funk records you half-remember stand next to newer dance music that shares their warmth. The goal is the slot after the headliner, when the big moment has passed and a crowd needs reminding that it's not that serious. Have fun. Enjoy yourself.
+> NoBigDeal plays like the host of a house party in a living room full of friends. It isn't a technical display or an ego-driven DJ bore. Vibe, selection and connection lead the way.
+>
+> The music is everything.
+>
+> Sets are built for the moment after the headliner: the one that makes someone walking back to camp grab a friend and stay for one more record.
 
-*(77 words. Written without pronouns on purpose. Add yours if you want them.)*
+*(Your own words, lightly tidied: "ego-driven" hyphenated, and the last line made a full sentence. This is the bio on the Wax Poetic selector page and the artist site. Third person, no pronouns.)*
 
 ## 5. First-person story (two short paragraphs)
 
@@ -44,19 +50,9 @@ Shorter, if someone asks "what kind of DJ?" at a bar:
 
 > The set I'm working toward is the one right after the headliner at a festival. The big moment's over and people are heading back to camp. That's when I want to put on something that reminds everybody it's not that serious, and see who grabs a friend and stays for one more record.
 
-## 6. EPK bio (~200 words)
+## 6. EPK bio
 
-*Why this exists beyond the short bio: a booker reading the short one will ask, "Started in 2026. Can this person actually hold a floor, and what would the set sound like in my slot?" This version answers with how a set is built and what the recording shows. It doesn't claim experience that isn't there.*
-
-> NoBigDeal is a DJ who started in 2026 and plays like the host of a house party with friends. It isn't a technical display. It's selection, vibe and connection, and the music is everything.
->
-> A NoBigDeal set follows one rule: never more than two records in a row from the same era. Classic soul, funk and disco keep handing off to newer dance records that sound like they grew up listening to them, and then back again. The mix of eras is the whole joke. A record people half-remember lands next to one they've never heard, and both sound better for it.
->
-> The set is built for the moment after the headliner. The big show is over, the crowd is deciding whether to call it a night, and the job is to remind everyone it's not that serious: have fun and enjoy yourself. The first ten minutes are designed around one question: what makes someone walking back to camp grab a friend and stay for one more record?
->
-> The first mix series, *One More Record*, documents that idea in 20–30 minute live takes. Listen: **[LISTENING LINK — NOT YET RECORDED]**
-
-*(~190 words.)*
+Retired 2026-12-03. You replaced it with the bio in section 4, and cut "How a set works" and "What to expect" from the pages. Use section 4 everywhere.
 
 ## 7. Three creative principles
 

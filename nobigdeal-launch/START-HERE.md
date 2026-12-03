@@ -37,7 +37,7 @@ If you have one, run the 15-minute check in [FIRST-MIX](FIRST-MIX.md#already-hav
 | **Artist name (public)** | NoBigDeal |
 | **Started DJing** | 2026 *(your correction; it overrides older summaries)* |
 | **Listening link** | `[LISTENING LINK — NOT YET RECORDED]` |
-| **Series** | *One More Record* (working title). Rule: never more than two records in a row from the same era |
+| **Series** | *One More Record* (working title). The NBD mix series |
 
 **Confirmed facts (from you):**
 - Your DJ name is NoBigDeal. Your DJ career is separate from your promoter career.
@@ -51,14 +51,14 @@ If you have one, run the 15-minute check in [FIRST-MIX](FIRST-MIX.md#already-hav
 **Exact approved wording:**
 - Hook: ______
 - Spoken intro: ______
-- Short bio: ______
-- EPK bio: ______
+- Bio: ______
 - Location line: ______
 
 **Draft wording (not approved):**
-- Hook: *"NoBigDeal. The house party after the headliner."*
+- Hook: *"NoBigDeal. It’s not that serious…"* (your pick)
+- Bio: your own wording, in [ARTIST-KIT](ARTIST-KIT.md) section 4
 - Spoken intro: *"I DJ as NoBigDeal. It's basically a house party with friends: old soul and funk next to newer dance records, and the only job is getting people to loosen up and have fun."*
-- Bios, principles, cover brief: [ARTIST-KIT](ARTIST-KIT.md)
+- Principles, cover brief: [ARTIST-KIT](ARTIST-KIT.md)
 
 **Musical details (verification status):**
 | Track | Status |
