@@ -17,7 +17,8 @@ If you have one, run the 15-minute check in [FIRST-MIX](FIRST-MIX.md#already-hav
 3. [**FIRST-MIX.md**](FIRST-MIX.md): *One More Record* series, first ten minutes, recording checklist, tracklist
 4. [**BOOKING.md**](BOOKING.md): ranked leads, pitches, follow-up
 5. [**90-DAYS.md**](90-DAYS.md): week one (180 min), floor notes, months 1–3, posts
-6. [**site/index.html**](site/index.html): one-page artist site (DRAFT, set to noindex). Print it or save it as a PDF to get the two-page EPK. The PDF is not stored in git. It's a single file with no build step and no outside requests. To go live: approve the copy, delete the draft strip and the `noindex` line, then fill the four placeholders under "Booking and press".
+6. [**brand/**](brand/README.md): your chosen logo (the hand-drawn winking shrug, "wall tag" lettering) in every format, with a guide to which file to use where.
+7. [**site/index.html**](site/index.html): one-page artist site (DRAFT, set to noindex). Print it or save it as a PDF to get the two-page EPK. The PDF is not stored in git. It's a single file with no build step and no outside requests. To go live: approve the copy, delete the draft strip and the `noindex` line, then fill the four placeholders under "Booking and press".
 
 ## From this folder to a listening link and a pitch (minimum steps)
 1. Record a 60-second test and check it on your phone. → [FIRST-MIX › Recording checklist](FIRST-MIX.md#recording-checklist-existing-gear-no-spend)
@@ -45,6 +46,7 @@ If you have one, run the 15-minute check in [FIRST-MIX](FIRST-MIX.md#already-hav
 - The 90-day win: still finding music that makes your friends dance at Wax Poetic.
 - The pairing you identified: Jungle → TOKiMONSTA. Three records you'd put in one set: James Brown, The O'Jays, Rufus featuring Chaka Khan. The room's reaction hasn't been described.
 - Visual: the rain scene from the film reference (yes). Reality-TV gloss (veto). Real photography only.
+- Logo: you picked the hand-drawn winking shrug with "wall tag" lettering (2026-12-03). Files are in [brand/](brand/README.md).
 
 **Exact approved wording:**
 - Hook: ______
@@ -69,7 +71,7 @@ If you have one, run the 15-minute check in [FIRST-MIX](FIRST-MIX.md#already-hav
 
 *No catalog match can say which version you own. Check your files before publishing a tracklist.*
 
-**Missing assets:** a listening link (or recording) · a cover photo (brief ready; plain type works until then) · approved copy · location line · a confirmed James Brown title · live-page confirmation of lead #1's address.
+**Missing assets:** a listening link (or recording) · a cover photo (brief ready; the logo on navy works until then) · approved copy · location line · a confirmed James Brown title · live-page confirmation of lead #1's address.
 
 **Privacy choices (in force):** you approved (2026-12-03) showing NoBigDeal as a Wax Poetic selector on the Wax Poetic site's Selectors page (draft PR: waxpoetichifi #44). Everywhere else, public materials still leave out Wax Poetic, Sebastopol, your promoter history, your ticketing day job, your family, and any city or region. Booking leads come from public routes only. Your company relationships weren't mined, and any overlap is yours to strike. Nobody is photographed without their agreement. No AI imagery, no film stills.
 
