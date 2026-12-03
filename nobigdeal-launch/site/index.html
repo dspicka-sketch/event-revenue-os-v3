@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DRAFT: keep out of search engines until the copy is approved. Remove this line when it goes live. -->
+<meta name="robots" content="noindex, nofollow">
+<title>NoBigDeal: the house party after the headliner</title>
+<meta name="description" content="NoBigDeal is a DJ who plays like the host of a house party with friends. Old soul and funk next to newer dance records.">
+<style>
+  :root {
+    --night: #101a2b;
+    --night-2: #172338;
+    --porch: #f0b55e;
+    --porch-soft: #f6d39e;
+    --wet: #dce6ee;
+    --yard: #5c7a63;
+    --dusk: #8e9aab;
+    --measure: 34rem;
+    --font: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--night);
+    color: var(--wet);
+    font-family: var(--font);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  a { color: var(--porch); text-underline-offset: 0.2em; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--porch); outline-offset: 3px; border-radius: 4px; }
+
+  /* Draft strip: delete this element when approved */
+  .draft {
+    background: var(--porch);
+    color: var(--night);
+    font-size: 0.875rem;
+    padding: 0.5rem 1.25rem;
+    text-align: center;
+  }
+
+  /* Hero: porch light in the rain */
+  .porch {
+    position: relative;
+    min-height: 88vh;
+    min-height: 88svh;
+    display: flex;
+    align-items: flex-end;
+    padding: 2rem 1.25rem 3.5rem;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse 60% 55% at 78% 18%, rgba(240,181,94,0.55), rgba(240,181,94,0.12) 45%, transparent 70%),
+      linear-gradient(180deg, var(--night-2), var(--night) 70%);
+  }
+  .bulb {
+    position: absolute; top: 14%; right: 18%;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: #fff4dd;
+    box-shadow: 0 0 22px 8px rgba(246,211,158,0.85);
+  }
+  .rain {
+    position: absolute; inset: 0;
+    pointer-events: none;
+    -webkit-mask-image: radial-gradient(ellipse 55% 70% at 78% 30%, #000 20%, transparent 72%);
+            mask-image: radial-gradient(ellipse 55% 70% at 78% 30%, #000 20%, transparent 72%);
+  }
+  .rain i {
+    position: absolute; top: -20%;
+    width: 1.5px; height: 70px;
+    background: linear-gradient(180deg, transparent, rgba(255,240,214,0.85));
+    border-radius: 2px;
+    transform: rotate(8deg);
+    animation: fall linear infinite;
+  }
+  @keyframes fall { to { transform: translate(-28px, 140vh) rotate(8deg); } }
+  @media (prefers-reduced-motion: reduce) {
+    .rain i { animation: none; top: auto; }
+  }
+  .porch-text { position: relative; max-width: 60rem; margin: 0 auto; width: 100%; }
+  .wordmark {
+    margin: 0;
+    font-size: clamp(3.4rem, 17vw, 9.5rem);
+    line-height: 0.9;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    text-transform: lowercase;
+    color: var(--porch-soft);
+    text-shadow: 0 0 40px rgba(240,181,94,0.25);
+  }
+  .hook {
+    margin: 1rem 0 0;
+    font-size: clamp(1.25rem, 4.6vw, 1.9rem);
+    line-height: 1.25;
+    max-width: 22ch;
+    color: var(--wet);
+  }
+
+  main { padding: 0 1.25rem; }
+  section {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 3.5rem 0;
+    border-top: 1px solid rgba(220,230,238,0.12);
+  }
+  section:first-child { border-top: 0; }
+  h2 {
+    margin: 0 0 1rem;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--porch-soft);
+  }
+  p { margin: 0 0 1rem; max-width: var(--measure); }
+  .lede { font-size: 1.25rem; line-height: 1.5; }
+  .quiet { color: var(--dusk); }
+
+  /* Listen */
+  .listen {
+    display: grid;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 18px;
+    background: var(--night-2);
+    border: 1px dashed rgba(240,181,94,0.45);
+    max-width: 40rem;
+  }
+  .listen h3 { margin: 0; font-size: 1.2rem; color: var(--wet); }
+  .listen p { margin: 0; }
+  .btn {
+    justify-self: start;
+    font: inherit; font-weight: 700;
+    padding: 0.8rem 1.3rem;
+    border-radius: 999px;
+    border: 0;
+    background: var(--porch);
+    color: var(--night);
+    text-decoration: none;
+  }
+  .btn[aria-disabled="true"] { background: transparent; color: var(--dusk); border: 1px solid var(--dusk); cursor: not-allowed; }
+
+  /* The rule: era strip */
+  .eras { display: flex; gap: 6px; margin: 1.5rem 0 0.75rem; max-width: 40rem; }
+  .eras span {
+    flex: 1; height: 54px; border-radius: 10px;
+    display: grid; place-items: end start; padding: 0.4rem 0.5rem;
+    font-size: 0.75rem; line-height: 1.1;
+  }
+  .old { background: var(--porch); color: var(--night); }
+  .new { background: var(--yard); color: #f2f6f3; }
+  .key { font-size: 0.9rem; color: var(--dusk); max-width: 40rem; }
+
+  /* Where it fits */
+  .slots { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; max-width: 44rem; }
+  .slots li { padding-left: 1rem; border-left: 3px solid var(--yard); }
+  .slots li.goal { border-left-color: var(--porch); }
+  .slots strong { display: block; color: var(--wet); }
+  .slots span { color: var(--dusk); }
+
+  .principles { display: grid; gap: 1.5rem; max-width: 44rem; }
+  .principles h3 { margin: 0 0 0.25rem; font-size: 1.1rem; color: var(--wet); }
+  .principles p { margin: 0; color: var(--dusk); }
+
+  dl.facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.25rem; margin: 0; max-width: 40rem; }
+  dl.facts dt { color: var(--dusk); }
+  dl.facts dd { margin: 0; }
+  .todo { color: var(--porch); font-style: normal; }
+
+  footer { max-width: 60rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; color: var(--dusk); font-size: 0.875rem; }
+
+  @media (min-width: 52rem) {
+    .porch { padding: 3rem 3rem 5rem; }
+    main { padding: 0 3rem; }
+    .two { display: grid; grid-template-columns: 14rem 1fr; gap: 2rem; }
+    .two h2 { margin-top: 0.2rem; }
+  }
+
+  /* Print = the EPK. Light paper, no rain, no draft-only chrome. */
+  @media print {
+    @page { size: letter; margin: 0.6in; }
+    body { background: #fff; color: #1b2433; font-size: 10pt; line-height: 1.4; }
+    .draft { background: none; color: #8a5a12; border: 1px solid #c88b2e; border-radius: 6px; font-size: 8.5pt; }
+    .porch { min-height: 0; padding: 0.3in 0 0.2in; background: none; }
+    .rain, .bulb { display: none; }
+    .wordmark { color: #1b2433; text-shadow: none; font-size: 46pt; }
+    .hook { color: #1b2433; font-size: 15pt; max-width: none; }
+    main { padding: 0; }
+    section { padding: 0.12in 0; border-top: 1px solid #d5dbe3; break-inside: auto; }
+    .slots li, .principles > div, .listen, .eras { break-inside: avoid; }
+    .slots { gap: 0.08in; } .principles { gap: 0.1in; }
+    .two { display: grid; grid-template-columns: 1.5in 1fr; gap: 0.25in; }
+    h2 { color: #1b2433; font-size: 12.5pt; }
+    p, .lede { font-size: 10pt; max-width: none; margin-bottom: 0.08in; }
+    .quiet, .slots span, .principles p, dl.facts dt, .key, footer { color: #556274; }
+    .listen { background: none; border: 1px dashed #c88b2e; padding: 0.15in; }
+    .listen h3, .slots strong, .principles h3 { color: #1b2433; }
+    .btn { display: none; }
+    .eras span { height: 30pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .old { background: #f0b55e; } .new { background: #5c7a63; }
+    .print-hide { display: none; }
+    a { color: #1b2433; }
+    footer { padding: 0.15in 0 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="draft" role="note">Draft: not approved for publication. Placeholders are marked.</div>
+
+<header class="porch">
+  <div class="bulb" aria-hidden="true"></div>
+  <div class="rain" aria-hidden="true" id="rain"></div>
+  <div class="porch-text">
+    <h1 class="wordmark">nobigdeal</h1>
+    <p class="hook">The house party after the headliner.</p>
+  </div>
+</header>
+
+<main>
+
+  <section class="two" id="listen" aria-labelledby="listen-h">
+    <h2 id="listen-h">Listen</h2>
+    <div>
+      <div class="listen">
+        <h3>One More Record 01: Walking Back to Camp</h3>
+        <p class="quiet">A 20–30 minute live take built around one question: what makes someone walking back to camp after the headliner grab a friend and stay for one more record?</p>
+        <a class="btn" aria-disabled="true" role="link">Mix coming soon</a>
+        <!-- When the link exists: replace the line above with
+             <a class="btn" href="YOUR-LINK">Play the mix</a> -->
+      </div>
+    </div>
+  </section>
+
+  <section class="two" id="about" aria-labelledby="about-h">
+    <h2 id="about-h">About</h2>
+    <div>
+      <p class="lede">NoBigDeal plays like the host of a house party with friends: carefree, unpretentious, and all about the music.</p>
+      <p>Started in 2026, NoBigDeal builds sets on selection, vibe and connection rather than technical display. Soul and funk records you half-remember stand next to newer dance music that shares their warmth. The goal is the slot after the headliner, when the big moment has passed and a crowd needs reminding that it's not that serious. Have fun. Enjoy yourself.</p>
+    </div>
+  </section>
+
+  <section class="two" id="sound" aria-labelledby="sound-h">
+    <h2 id="sound-h">How a set works</h2>
+    <div>
+      <p>One rule: never more than two records in a row from the same era. Classic soul, funk and disco keep handing off to newer dance records that sound like they grew up listening to them, and then back again.</p>
+      <div class="eras" role="img" aria-label="Example order of a set: classic, classic, new, classic, new, new, classic. Never three in a row from the same era.">
+        <span class="old">classic</span><span class="old">classic</span><span class="new">new</span><span class="old">classic</span><span class="new">new</span><span class="new">new</span><span class="old">classic</span>
+      </div>
+      <p class="key">An example order. The mix of eras is the whole joke: a record people half-remember lands next to one they've never heard, and both sound better for it.</p>
+    </div>
+  </section>
+
+  <section class="two" id="fit" aria-labelledby="fit-h">
+    <h2 id="fit-h">Where it fits on a bill</h2>
+    <ul class="slots">
+      <li class="goal"><strong>After the headliner</strong><span>The set it's built for: the big moment is over, people are deciding whether to leave. Pressure comes off, the fun stays.</span></li>
+      <li><strong>Late slot or closer at a disco, soul or open-format night</strong><span>Voices, horns and handclaps. Old records next to newer ones that sound like they grew up on them.</span></li>
+      <li><strong>Guest mix on radio</strong><span>A <em>One More Record</em> episode: 20–30 minutes, one take.</span></li>
+      <li><strong>Warm-up</strong><span>When the brief is "get people moving and happy."</span></li>
+    </ul>
+  </section>
+
+  <section class="two" id="longer" aria-labelledby="longer-h">
+    <h2 id="longer-h">The longer version</h2>
+    <div>
+      <p>NoBigDeal is a DJ who started in 2026 and plays like the host of a house party with friends. It isn't a technical display. It's selection, vibe and connection, and the music is everything.</p>
+      <p>The set is built for the moment after the headliner. The big show is over, the crowd is deciding whether to call it a night, and the job is to remind everyone it's not that serious: have fun and enjoy yourself. The first ten minutes are designed around one question: what makes someone walking back to camp grab a friend and stay for one more record?</p>
+      <p>The first mix series, <em>One More Record</em>, documents that idea in 20–30 minute live takes.</p>
+    </div>
+  </section>
+
+  <section class="two" id="principles" aria-labelledby="principles-h">
+    <h2 id="principles-h">What to expect</h2>
+    <div class="principles">
+      <div><h3>The record has to win the floor, not the booth.</h3><p>Vocals, horns, handclaps, grooves people can move to. No transition that exists to show the mix off.</p></div>
+      <div><h3>Lower the stakes, not the energy.</h3><p>After a big moment, intensity gives way to warmth: a sing-along instead of another drop. People keep moving.</p></div>
+      <div><h3>Built for dancing.</h3><p>Not a technical showcase or background music. If you want people loose and on the floor, that's the job.</p></div>
+    </div>
+  </section>
+
+  <section class="two" id="booking" aria-labelledby="booking-h">
+    <h2 id="booking-h">Booking and press</h2>
+    <dl class="facts">
+      <dt>Booking</dt><dd><em class="todo">[Contact to be added]</em></dd>
+      <dt>Based in</dt><dd><em class="todo">[Location to be approved]</em></dd>
+      <dt>Mix</dt><dd><em class="todo">[Listening link coming]</em></dd>
+      <dt>Photos</dt><dd><em class="todo">[Coming]</em></dd>
+      <dt>Name</dt><dd>NoBigDeal (one word, capital N, B, D). Wordmark: lowercase <span aria-hidden="true">“nobigdeal”</span>.</dd>
+    </dl>
+    <p class="quiet print-hide" style="margin-top:1.25rem">Print or save this page as a PDF to get the one-page press kit.</p>
+  </section>
+
+</main>
+
+<footer>NoBigDeal, DJ since 2026.</footer>
+
+<script>
+  // Rain: a few dozen streaks in the porch light. Static if reduced motion is on.
+  (function () {
+    var rain = document.getElementById('rain');
+    if (!rain) return;
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var count = window.innerWidth < 600 ? 34 : 60;
+    for (var i = 0; i < count; i++) {
+      var d = document.createElement('i');
+      d.style.left = (40 + Math.random() * 60) + '%';
+      d.style.opacity = (0.35 + Math.random() * 0.6).toFixed(2);
+      d.style.height = (40 + Math.random() * 60) + 'px';
+      if (still) {
+        d.style.top = (Math.random() * 90) + '%';
+      } else {
+        d.style.animationDuration = (0.7 + Math.random() * 0.7).toFixed(2) + 's';
+        d.style.animationDelay = (-Math.random() * 2).toFixed(2) + 's';
+      }
+      rain.appendChild(d);
+    }
+  })();
+</script>
+</body>
+</html>

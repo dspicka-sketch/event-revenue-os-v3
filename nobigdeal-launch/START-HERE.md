@@ -17,6 +17,7 @@ If you have one, run the 15-minute check in [FIRST-MIX](FIRST-MIX.md#already-hav
 3. [**FIRST-MIX.md**](FIRST-MIX.md): *One More Record* series, first ten minutes, recording checklist, tracklist
 4. [**BOOKING.md**](BOOKING.md): ranked leads, pitches, follow-up
 5. [**90-DAYS.md**](90-DAYS.md): week one (180 min), floor notes, months 1–3, posts
+6. [**site/index.html**](site/index.html): one-page artist site (DRAFT, set to noindex). Print it or save it as a PDF to get the two-page EPK. The PDF is not stored in git. It's a single file with no build step and no outside requests. To go live: approve the copy, delete the draft strip and the `noindex` line, then fill the four placeholders under "Booking and press".
 
 ## From this folder to a listening link and a pitch (minimum steps)
 1. Record a 60-second test and check it on your phone. → [FIRST-MIX › Recording checklist](FIRST-MIX.md#recording-checklist-existing-gear-no-spend)
