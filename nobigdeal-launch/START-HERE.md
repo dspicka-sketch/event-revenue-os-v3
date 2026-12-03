@@ -71,7 +71,7 @@ If you have one, run the 15-minute check in [FIRST-MIX](FIRST-MIX.md#already-hav
 
 **Missing assets:** a listening link (or recording) · a cover photo (brief ready; plain type works until then) · approved copy · location line · a confirmed James Brown title · live-page confirmation of lead #1's address.
 
-**Privacy choices (in force):** public materials leave out Wax Poetic, Sebastopol, your promoter history, your ticketing day job, your family, and any city or region. Booking leads come from public routes only. Your company relationships weren't mined, and any overlap is yours to strike. Nobody is photographed without their agreement. No AI imagery, no film stills.
+**Privacy choices (in force):** you approved (2026-12-03) showing NoBigDeal as a Wax Poetic selector on the Wax Poetic site's Selectors page (draft PR: waxpoetichifi #44). Everywhere else, public materials still leave out Wax Poetic, Sebastopol, your promoter history, your ticketing day job, your family, and any city or region. Booking leads come from public routes only. Your company relationships weren't mined, and any overlap is yours to strike. Nobody is photographed without their agreement. No AI imagery, no film stills.
 
 **Best booking lead:** Lower Grand Radio (Oakland, internet radio). Fit and contact are confirmed only from search copies of the pages, so confirm on the live page before sending. Details: [BOOKING](BOOKING.md).
 
